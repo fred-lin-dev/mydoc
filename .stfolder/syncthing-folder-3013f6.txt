@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: mydoc
+created: 2026-11-03T07:05:11+01:00

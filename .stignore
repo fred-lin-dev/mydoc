@@ -1,0 +1,28 @@
+// ─── Ignorés par Syncthing ────────────────────────────────────────────────
+// Ce fichier n'est jamais synchronisé : il ne vaut que pour ce poste.
+// Le poste est en « Send Only », le téléphone en « Receive Only » :
+// rien ne remonte jamais d'ici.
+
+// NB : Extras/ (les 57 livres, 368 Mo) EST synchronisé, sur demande, pour
+// que les liens vers les PDF marchent aussi sur le téléphone. C'est le seul
+// endroit où ce dossier diverge de .gitignore, qui lui l'exclut toujours :
+// git ne sait pas diffuser utilement des PDF, Syncthing si.
+
+// Dépôt git : aucun usage sur Android, et les fichiers de verrou sont
+// une source classique de conflits.
+/.git
+
+// État local de l'interface Obsidian, réécrit en permanence.
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/cache
+
+// Fichiers de conflit : à garder strictement locaux, jamais à propager.
+// Un .sync-conflict-*.md tombé dans Esprit/ porte les mêmes identifiants
+// Anki que l'original — voir Meta/Guide-Reprise.md § 5, « Déplacer une
+// carte entre deux notes » et « Un trou dans la suite des identifiants ».
+*.sync-conflict-*
+
+// Sous-produits.
+/.trash
+__pycache__
