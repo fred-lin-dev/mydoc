@@ -6,7 +6,7 @@ tags: [meta/moc, lexique/français]
 > **Un index n'explique jamais** (décision 04). Une ligne par note, aucun savoir
 > propre, aucune carte.
 
-**0 note atomique · 6 fiches de vocabulaire · 115 mots**
+**0 note atomique · 6 fiches de vocabulaire · 115 mots · 1 référence**
 
 **Domaine ouvert le 2026-10-03**, et c'est la seule fermeture par *ouverture* du vault :
 [[Ref-Lecture_Lacunes]] n° 8 constatait un domaine déclaré, promis par un niveau
@@ -95,6 +95,14 @@ veux pouvoir dire », pas « le champ lexical de ».*
 > `gloss over` / `brush aside` du côté anglais. Il sert à produire des candidats ; le
 > jugement se fait à la lecture. C'est le même statut que les tests 2 et 3 de
 > [[Ref-Lecture_Lacunes]].
+
+## La référence
+
+*Consultée, pas apprise : le critère d'entrée des fiches ne s'y applique pas.*
+
+| Référence | Entrées | À quoi elle sert |
+|---|---|---|
+| [[Ref-Vocabulaire_Articulé]] | 133 | **remplacer un mot courant** en écrivant, sans carte Anki |
 
 ---
 

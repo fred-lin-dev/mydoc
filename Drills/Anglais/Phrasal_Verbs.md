@@ -54,7 +54,7 @@ tu liras `figure it out` et il faut retrouver le verbe dessous.
 ## Raisonner et argumenter
 
 Q: **account for** — sens ?
-A: expliquer ou justifier, rendre compte de. *Insécable.* — *This alone accounts for half the variance.*
+A: expliquer ou justifier, rendre compte de ; **représenter** une part d'un total. *Insécable.* — *This alone accounts for half the variance.*
 <!--ID: 1791048840239-->
 
 

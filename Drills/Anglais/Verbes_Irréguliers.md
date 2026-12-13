@@ -784,7 +784,7 @@ A: spoke / spoken
 
 
 Q: **speed** *(aller vite)* — prétérit et participe passé ?
-A: sped / sped — *au sens de* speed up*, il fait* speeded / speeded.
+A: sped / sped — *de même pour* speed up *:* sped up. *Variante possible :* speeded up.
 <!--ID: 1791047776478-->
 
 
@@ -804,7 +804,7 @@ A: spilled / spilled. *Britannique :* spilt / spilt — à reconnaître, pas à 
 
 
 Q: **spit** — prétérit et participe passé ?
-A: spit / spit. *Britannique :* spat / spat — mais spat reste fréquent à l'écrit américain : c'est le cas le moins net des vingt-six.
+A: spit / spit. *Britannique :* spat / spat — *juste aussi en américain, où les deux formes coexistent.*
 <!--ID: 1791047776489-->
 
 
@@ -864,7 +864,7 @@ A: strode / stridden — *le participe est rare et souvent évité.*
 
 
 Q: **strike** *(frapper)* — prétérit et participe passé ?
-A: struck / struck — *au sens de frapper d'un mal, le participe est* stricken.
+A: struck / struck — *stricken s'emploie surtout comme adjectif, pour « accablé, atteint » :* stricken with grief.
 <!--ID: 1791047776521-->
 
 

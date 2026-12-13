@@ -30,18 +30,19 @@ tags: [meta/guide]
 
 ## 2 · L'état, en chiffres
 
-*Recalculé depuis les fichiers le 2026-10-02. **Ne pas faire confiance à ce bloc sans le
-revérifier** — il a été périmé deux fois, et c'est le seul endroit du vault qu'aucun
+*Recalculé le 2026-11-30 depuis les fichiers, et depuis la base Anki du 2026-11-26 pour les
+révisions. **Ne pas faire confiance à ce bloc sans le revérifier** — il a été périmé trois fois, et c'est le seul endroit du vault qu'aucun
 contrôle ne vérifie.*
 
 ```
-241 notes · 164 Concept- · 41 Source- · 19 Ref- · 6 MOC- · 6 Vocab- · 5 Guide-
+242 notes · 164 Concept- · 41 Source- · 20 Ref- · 6 MOC- · 6 Vocab- · 5 Guide-
 0 erreur · 0 alerte · 0 info — l'audit est entièrement vide
-887 cartes écrites, **toutes synchronisées** · 1004 cartes dans Anki, 221 vues
+887 notes Anki écrites (Drills/ compris), **toutes synchronisées** · 1004 cartes dans Anki, 262 vues
 87 titres à l'inventaire, 57 sur le disque (368 Mo) — dont 1 EPUB
 ```
 
-> ⚠️ **`Drills/` n'est pas dans ces chiffres, et c'est voulu.** C'est le seul dossier
+> ⚠️ **`Drills/` n'est pas dans le compte des 242 notes, et c'est voulu** — mais ses cartes
+> sont bien dans les totaux Anki. C'est le seul dossier
 > **hors Zettelkasten** : du matériel d'entraînement, exclu de `Scripts/audit.py`, sans
 > `fiabilite` ni MOC ni test de citabilité, et dans son propre deck Anki hors de
 > `Zettelkasten::`. Il porte pourtant **un tiers des cartes du dispositif** :
@@ -64,19 +65,20 @@ contrôle ne vérifie.*
 | `Social/` | **61** | 14 | 7 |
 | `Tech/` | **4** | 2 | 0 |
 | `Corps/` | **14** | 2 | 1 |
-| `Lexique/` | **0** — 6 `Vocab-` | 0 | 0 |
+| `Lexique/` | **0** — 6 `Vocab-` | 0 | 1 |
 
 **Verdicts :** 🟠 69 · ⬜ 66 · 🟢 20 · 🔴 5 · 🔵 4 · **⚪ 0**
 Les **98 verdicts datés** portent une `fiabilite_date` ; horizon 24 mois, le plus ancien a
-0 mois. **La file de vérification est vide** — les 42 dettes de la construction ont toutes
+2 mois. **La file de vérification est vide** — les 42 dettes de la construction ont toutes
 été examinées, les 4 restantes sont en `🔵 invérifiable`.
 
-**Inventaire :** 34 fichés · 13 lu-sans-fiche · 19 illustration · 21 dehors.
-**12 titres du disque ne sont sur aucune liste de lecture** — niveau tranché, conservation
+**Inventaire :** 34 fichés · 9 lu-sans-fiche · 19 illustration · 25 dehors.
+**9 titres du disque ne sont sur aucune liste de lecture** — niveau tranché, conservation
 tranchée. **Aucun livre `fiché` n'est sans fiche.** *Style* et *Exercised* ont été acquis et
 convertis le même jour, le 2026-10-02 — les deux dettes ont vécu quelques heures.
 
-**Révision Anki : 27 cartes vues sur 466.** C'est la seule boucle de rétroaction qui trouve
+**Révision Anki : 32 cartes vues sur les 468 tirées des `Concept-`**, 3 sur 230 pour
+`Lexique/`, 227 sur 306 pour `Anglais`. C'est la seule boucle de rétroaction qui trouve
 ce que ni l'audit ni Claude ne trouvent — elle a détecté les 92 questions sans contexte et
 trois énoncés incompréhensibles. **Marquer d'un drapeau toute carte qu'on ne comprend pas**,
 et en reparler à cinq ou six.
